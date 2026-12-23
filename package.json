@@ -2,7 +2,7 @@
   "name": "vanilla-components",
   "description": "A collection of web components built with vanilla JavaScript and TypeScript.",
   "private": false,
-  "version": "0.7.0",
+  "version": "1.0.0",
   "type": "module",
   "main": "./package/install.js",
   "bin": "./package/install.js",
@@ -19,7 +19,7 @@
     "run-on-start": "node ./scripts/run-on-startup.js",
     "clean-code": "tsc",
     "test": "npx playwright test",
-    "test:ui" : "npx playwright test --ui",
+    "test:ui": "npx playwright test --ui",
     "test:iterate": "npx playwright test --config tests/playwright.iteration.config.ts"
   },
   "devDependencies": {
